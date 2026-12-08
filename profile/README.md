@@ -4,9 +4,12 @@
 
 > Correctness fixes for the open-source tools behind quantitative finance and econometrics.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+<a href="https://github.com/search?type=pullrequests&q=author%3ACustomBooch%20is%3Apr%20-user%3ACustomBooch%20-user%3ACustomBooch-oss%20is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=author%3ACustomBooch%20is%3Apr%20-user%3ACustomBooch%20-user%3ACustomBooch-oss%20is%3Amerged&label=merged%20pull%20requests&color=2ea44f&style=flat-square" alt="Merged pull requests"></a>
+<a href="https://github.com/search?type=pullrequests&q=author%3ACustomBooch%20is%3Apr%20-user%3ACustomBooch%20-user%3ACustomBooch-oss%20is%3Aopen"><img src="https://img.shields.io/github/issues-search?query=author%3ACustomBooch%20is%3Apr%20-user%3ACustomBooch%20-user%3ACustomBooch-oss%20is%3Aopen&label=open%20pull%20requests&color=0969da&style=flat-square" alt="Open pull requests"></a>
+<br>
+<a href="https://github.com/search?type=pullrequests&q=author%3ACustomBooch%20is%3Apr%20-user%3ACustomBooch%20-user%3ACustomBooch-oss%20language%3APython"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python pull requests"></a>
+<a href="https://github.com/search?type=pullrequests&q=author%3ACustomBooch%20is%3Apr%20-user%3ACustomBooch%20-user%3ACustomBooch-oss%20language%3ARust"><img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust pull requests"></a>
+<a href="https://github.com/search?type=pullrequests&q=author%3ACustomBooch%20is%3Apr%20-user%3ACustomBooch%20-user%3ACustomBooch-oss%20language%3AR"><img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R pull requests"></a>
 
 </div>
 
